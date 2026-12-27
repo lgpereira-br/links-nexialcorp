@@ -65,3 +65,32 @@ a.item:hover,a.item:focus-visible,.portal:hover,.portal:focus-visible{background
 .txt span,.portal span{color:rgba(242,244,247,.76)}
 .back{background:#2C3E50;border:1px solid rgba(255,255,255,.12)}
 .btn.ghost{border-color:rgba(255,255,255,.22);color:#FFFFFF}
+
+/* GEO-AUTORIDADE-2027: links discretos na home e paginas /sobre/ e /frameworks/ */
+.geonav{display:flex;justify-content:center;gap:22px;margin-top:18px;font-size:14px}
+.geonav a{color:rgba(242,244,247,.76);text-decoration:none;border-bottom:1px solid rgba(255,106,19,.55);padding-bottom:2px}
+.geonav a:hover,.geonav a:focus-visible{color:#FFFFFF;border-color:#FF6A13;outline:none}
+.doc{align-items:stretch;text-align:left}
+.doc .avatar.small{width:112px;height:112px;align-self:flex-start;margin-bottom:4px}
+.doc h1{align-self:flex-start;text-align:left;margin-top:18px;font-size:30px}
+.doc .sub{align-self:flex-start;text-align:left}
+.doc p{color:rgba(242,244,247,.88);line-height:1.6;font-size:16px;margin-top:12px}
+.doc .lead{font-size:18px;color:#FFFFFF;margin-top:18px}
+.doc h2{font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;color:#FFFFFF;margin-top:32px;padding-left:12px;border-left:4px solid #FF6A13}
+.doc h3{font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;color:#FF6A13;margin-top:18px}
+.doc a{color:#FFFFFF}
+.doc .portal b{color:#FFFFFF}
+.doc ol{margin:10px 0 0 22px;color:rgba(242,244,247,.88);line-height:1.6}
+.doc ol li{margin-top:8px;padding-left:4px}
+.doc ol li::marker{color:#FF6A13;font-weight:700}
+.fw{margin-top:8px}
+.fwnum{font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#FF6A13;margin-top:30px}
+.autor{font-size:14px!important;color:rgba(242,244,247,.7)!important;margin-top:6px!important}
+.faqs{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.faq{background:#2C3E50;border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:14px 18px}
+.faq summary{cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;color:#FFFFFF;line-height:1.4}
+.faq[open]{border-color:#FF6A13}
+.docnav{display:flex;flex-wrap:wrap;gap:18px;margin-top:32px;font-size:15px}
+.docnav a{color:rgba(242,244,247,.8);text-decoration:none;border-bottom:1px solid rgba(255,106,19,.55);padding-bottom:2px}
+.docnav a:hover{color:#FFFFFF;border-color:#FF6A13}
+@media (max-width:420px){.doc h1{font-size:26px}.doc h2{font-size:20px}}

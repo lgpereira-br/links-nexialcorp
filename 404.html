@@ -9,6 +9,8 @@
 (function(){
   var p = location.pathname.replace(/\/+$/, '');
   if (p === '/colunas' || p.indexOf('/colunas') === 0) { location.replace('/colunas' + location.search); }
+  if (p === '/sobre') { location.replace('/sobre/' + location.search); }
+  if (p === '/frameworks') { location.replace('/frameworks/' + location.search); }
 })();
 </script>
 </head>
