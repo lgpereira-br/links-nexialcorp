@@ -94,3 +94,7 @@ a.item:hover,a.item:focus-visible,.portal:hover,.portal:focus-visible{background
 .docnav a{color:rgba(242,244,247,.8);text-decoration:none;border-bottom:1px solid rgba(255,106,19,.55);padding-bottom:2px}
 .docnav a:hover{color:#FFFFFF;border-color:#FF6A13}
 @media (max-width:420px){.doc h1{font-size:26px}.doc h2{font-size:20px}}
+
+/* GEO-PAGINA-2026: navegacao superior das paginas internas */
+.topnav{align-self:stretch;justify-content:flex-start;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px}
+.topnav a[aria-current="page"]{color:#FFFFFF;border-color:#FF6A13;font-weight:600}
